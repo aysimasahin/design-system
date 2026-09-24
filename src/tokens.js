@@ -1,4 +1,3 @@
-// src/tokens.js
 export const colors = {
   brand: {
     primary: "#084DA0",
@@ -13,13 +12,14 @@ export const colors = {
     disabled: "#9CA3AF",
   },
   surface: {
+    default: "#FFFFFF",
+    subtle: "#F9FAFB",
+    muted: "#F3F4F6",
     disabled: "#E5E7EB",
   },
   border: {
     default: "#D1D5DB",
-    disabled: "#E5E7EB",  
-    subtle: "#F9FAFB",
-    muted: "#F3F4F6",
+    disabled: "#E5E7EB",
   },
 };
 export const radius = {
