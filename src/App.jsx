@@ -1,5 +1,8 @@
 import { colors, radius, typography } from "./tokens";
 import Button from "./components/Button";
+import Switch from "./components/Switch";
+import SegmentedControl from "./components/SegmentedControl";
+import ColorSwatch from "./components/ColorSwatch";
 
 const colorList = [
   { name: "brand/primary", label: "Primary", value: colors.brand.primary },
@@ -76,6 +79,14 @@ const chip = {
   backgroundColor: "#FFFFFF",
   fontSize: "13px",
   color: colors.text.default,
+};
+const card = {
+  display: "flex",
+  alignItems: "center",
+  backgroundColor: "#FFFFFF",
+  border: `1px solid ${colors.border.default}`,
+  borderRadius: "12px",
+  padding: "24px",
 };
 
 const Swatch = ({ color }) => (
@@ -218,6 +229,46 @@ export default function App() {
                 </div>
               ))
             )}
+          </div>
+        </section>
+                {/* SEGMENTED CONTROL */}
+        <section style={{ marginBottom: "64px" }}>
+          <h2 style={sectionTitle}>Segmented Control</h2>
+          <div style={{ ...card, gap: "24px", padding: "24px", flexWrap: "wrap" }}>
+            <SegmentedControl options={["La Prima", "Icon"]} />
+            <SegmentedControl options={["Elektrikli", "Hibrit"]} />
+          </div>
+        </section>
+
+        {/* SWITCH */}
+        <section style={{ marginBottom: "64px" }}>
+          <h2 style={sectionTitle}>Switch</h2>
+          <div style={{ border: `1px solid ${colors.border.default}`, borderRadius: "12px", overflow: "hidden" }}>
+            <div style={{ display: "grid", gridTemplateColumns: "120px repeat(2, 1fr)", backgroundColor: colors.surface.muted, borderBottom: `1px solid ${colors.border.default}` }}>
+              <div style={{ padding: "12px 16px" }} />
+              {["Enabled", "Disabled"].map((h) => (
+                <div key={h} style={{ padding: "12px 16px", fontSize: "12px", fontWeight: 600, color: colors.text.disabled }}>{h}</div>
+              ))}
+            </div>
+            {[{ label: "On", on: true }, { label: "Off", on: false }].map((r, i) => (
+              <div key={r.label} style={{ display: "grid", gridTemplateColumns: "120px repeat(2, 1fr)", alignItems: "center", borderBottom: i === 1 ? "none" : `1px solid ${colors.border.default}` }}>
+                <div style={{ padding: "16px", fontWeight: 600, fontSize: "13px" }}>{r.label}</div>
+                <div style={{ padding: "16px" }}><Switch defaultChecked={r.on} /></div>
+                <div style={{ padding: "16px" }}><Switch checked={r.on} disabled /></div>
+              </div>
+            ))}
+          </div>
+        </section>
+
+        {/* COLOR SWATCH */}
+        <section style={{ marginBottom: "64px" }}>
+          <h2 style={sectionTitle}>Color Swatch</h2>
+          <div style={{ ...card, gap: "16px", padding: "24px", flexWrap: "wrap" }}>
+            <ColorSwatch color="#084DA0" selected />
+            <ColorSwatch color="#111827" />
+            <ColorSwatch color="#7E5537" />
+            <ColorSwatch color="#E5E7EB" />
+            <ColorSwatch color="#9CA3AF" />
           </div>
         </section>
       </div>
