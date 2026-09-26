@@ -43,3 +43,24 @@ export const typography = {
     { name: "Caption", role: "Dipnot / küçük",      mobile: 11, web: 13, weight: 400, line: 1.5 },
   ],
 };
+export const spacing = {
+  xs: "4px",
+  sm: "8px",
+  md: "12px",
+  lg: "16px",   // en sık kart içi boşluk
+  xl: "24px",   // web grid gutter
+  "2xl": "32px",
+  "3xl": "40px",
+  "4xl": "48px",
+  "5xl": "64px",
+  "6xl": "80px", // web sayfa kenar payı
+};
+
+export const layout = {
+  container: { mobile: "100%", web: "1440px" },
+  section:   { mobile: "48px", web: "64px" },   // bölüm dikey padding
+  grid: {
+    mobile: { columns: 4,  margin: "16px", gutter: "16px" },
+    web:    { columns: 12, margin: "80px", gutter: "24px" },
+  },
+};
