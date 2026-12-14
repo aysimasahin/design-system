@@ -10,7 +10,7 @@ A code-based design system built from my self-initiated **Fiat Türkiye website 
 
 ## Background
 
-I worked as a UX researcher on the Fiat Türkiye website project (heuristic evaluation, user flow analysis, moderated usability testing). Building on those findings, I designed a self-initiated redesign focused on **electric vehicle buyers**.
+I worked as a UX designer & researcher on the Fiat Türkiye website project (heuristic evaluation, user flow analysis, moderated usability testing). Building on those findings, I designed a self-initiated redesign focused on **electric vehicle buyers**.
 
 This repository is the next step: translating that Figma design into a living, code-based design system, so design decisions live as tokens and components rather than static screens.
 
